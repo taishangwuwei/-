@@ -21,6 +21,7 @@ import UnicodeTool from "@/components/tools/UnicodeTool";
 import TextReverse from "@/components/tools/TextReverse";
 import MarkdownTool from "@/components/tools/MarkdownTool";
 import SqlFormatter from "@/components/tools/SqlFormatter";
+import IdPhoto from "@/components/tools/IdPhoto";
 
 const toolComponents: Record<string, React.ComponentType> = {
   "json-formatter": JsonFormatter,
@@ -43,6 +44,7 @@ const toolComponents: Record<string, React.ComponentType> = {
   "text-reverse": TextReverse,
   markdown: MarkdownTool,
   "sql-formatter": SqlFormatter,
+  "id-photo": IdPhoto,
 };
 
 export function generateStaticParams() {

@@ -8,6 +8,7 @@ export const categories = [
   { id: 'generator', name: '生成工具', icon: '⚡' },
   { id: 'convert', name: '单位换算', icon: '📐' },
   { id: 'color', name: '颜色工具', icon: '🎨' },
+  { id: 'office', name: '办公必备', icon: '💼' },
 ] as const;
 
 // 工具定义
@@ -179,6 +180,14 @@ export const tools: Tool[] = [
     description: 'SQL 语句格式化美化',
     category: 'format',
     icon: 'SQ',
+    component: null,
+  },
+  {
+    slug: 'id-photo',
+    name: '证件照制作',
+    description: '在线裁剪证件照，支持一寸/二寸等常用尺寸，更换背景色',
+    category: 'office',
+    icon: '📷',
     component: null,
   },
 ];
